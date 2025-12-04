@@ -1,0 +1,19 @@
+{
+  "name": "thermal-printer-setup",
+  "version": "1.0.0",
+  "description": "Thermal receipt printer integration for Crazy Dragon",
+  "scripts": {
+    "install-printer": "npm install node-thermal-printer usb@2.11.0",
+    "test-printer": "node scripts/testPrinter.js",
+    "print-sample": "node scripts/printSampleReceipt.js",
+    "find-printers": "node scripts/findPrinters.js"
+  },
+  "dependencies": {
+    "node-thermal-printer": "^4.4.0",
+    "usb": "^2.11.0"
+  },
+  "devDependencies": {},
+  "optionalDependencies": {
+    "serialport": "^12.0.0"
+  }
+}
